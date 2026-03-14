@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Databases
+*.db
+assistant_db.json
+
+# Vector database
+chroma_db/
+
